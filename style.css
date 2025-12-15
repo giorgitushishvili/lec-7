@@ -1,0 +1,51 @@
+.bird {
+    width: 150px;
+    height: 150px;
+    animation: mymove 5s infinite;
+}
+.bird1 {
+    width: 150px;
+    height: 150px;
+    animation: mymove1 5s infinite;
+
+}
+.sun {
+    width: 150px;
+    height: 150px;
+    left: 0px;
+    top: 0px;
+    animation: sun 5s infinite;
+
+}
+.ae {
+    width: 150px;
+    height: 150px;
+    animation: ship 5s infinite;
+}
+@keyframes mymove {
+    from {left:100%; top:-100px;}
+    to { left:0px; top: -100px;}
+}
+@keyframes mymove1 {
+    from {left:100%; }
+    to { left:0px; }
+}
+@keyframes sun {
+    from {top: 0px;}
+    to { top:100px;}
+}
+@keyframes ship {
+    from {right:0px; bottom: -100px;}
+    to { right:-100%; bottom: -100px;}
+}
+body {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-image: url(back.jpg);
+
+}
+* {
+    position: relative;
+    width: 100%;
+}
